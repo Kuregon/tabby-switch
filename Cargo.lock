@@ -770,15 +770,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1c66915cc5391097de7a2b0b972e8505aa33c0df401fd3a6811dbdb32881ba48"
 
 [[package]]
-name = "fireswitch"
-version = "0.1.0"
-dependencies = [
- "iced",
- "wayland-client",
- "wayland-protocols-wlr",
-]
-
-[[package]]
 name = "foldhash"
 version = "0.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2751,6 +2742,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8eab9a99a024a169fe8a903cf9d4a3b3601109bcc13bd9e3c6fff259138626c4"
 dependencies = [
  "libc",
+]
+
+[[package]]
+name = "tabby-switch"
+version = "0.1.0"
+dependencies = [
+ "iced",
+ "wayland-client",
+ "wayland-protocols-wlr",
 ]
 
 [[package]]
